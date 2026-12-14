@@ -1,6 +1,6 @@
 # MEV in fixed gas price blockchains: analysis
 
-Data and notebooks for the paper **[MEV in fixed gas price blockchains: Terra Classic as a case of study](https://arxiv.org/abs/2303.04242)** (Carrillo and Hu, 2023), written during the Flashbots MEV research fellowship ([FRP-21](https://github.com/flashbots/mev-research/blob/main/FRPs/completed/FRP-21.md)).
+Data and notebooks for the paper **[MEV in fixed gas price blockchains: Terra Classic as a case of study](https://arxiv.org/abs/2303.04242)** (Carrillo and Hu, 2023), written during the Flashbots MEV research fellowship ([FRP-21](https://github.com/flashbots/mev-research/blob/main/FRPs/completed/FRP-21.md)). Talk: [FRP 21: MEV in Fixed Gas Price Blockchains](https://www.youtube.com/watch?v=QCKbSYG7fz0).
 
 On chains with a fixed gas price, searchers cannot win priority by bidding gas. These notebooks measure how searchers competed for cyclic arbitrage on Terra Classic instead.
 
